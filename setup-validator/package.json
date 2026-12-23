@@ -25,6 +25,6 @@
     "css": "^3.0.0",
     "express": "^5.1.0",
     "md5": "^2.3.0",
-    "node-html-parser": "^7.0.1"
+    "node-html-parser": "^9.0.22"
   }
 }
